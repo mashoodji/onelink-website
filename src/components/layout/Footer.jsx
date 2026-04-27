@@ -147,7 +147,7 @@ export default function Footer() {
                         </h4>
                         <div className="space-y-8">
                                 <a 
-                                    href="https://www.google.com/maps/dir/?api=1&destination=33.7225244,73.0788647&destination_place_id=ChIJcwOIBN6/3zgR1tF9e6AT-8A"
+                                    href="https://www.google.com/maps/dir/?api=1&destination=Irshad+Arcade+Aabpara+Market+Islamabad&destination_place_id=ChIJcwOIBN6/3zgR1tF9e6AT-8A"
                                     target="_blank"
                                     rel="noreferrer"
                                     className="flex items-start gap-4 group hover:bg-white/5 p-2 -m-2 rounded-2xl transition-all"

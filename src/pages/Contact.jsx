@@ -121,7 +121,7 @@ export default function Contact() {
                         <div className="bg-white rounded-[2.5rem] border border-slate-100 overflow-hidden shadow-sm">
                             <div className="p-4 bg-slate-50 border-b border-slate-100 flex justify-between items-center px-6">
                                 <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Aabpara Branch</span>
-                                <a href="https://www.google.com/maps/dir/?api=1&destination=33.7225244,73.0788647&destination_place_id=ChIJcwOIBN6/3zgR1tF9e6AT-8A" target="_blank" rel="noreferrer" className="text-teal-600 flex items-center gap-1 text-[10px] font-bold uppercase tracking-widest hover:underline">
+                                <a href="https://www.google.com/maps/dir/?api=1&destination=Irshad+Arcade+Aabpara+Market+Islamabad&destination_place_id=ChIJcwOIBN6/3zgR1tF9e6AT-8A" target="_blank" rel="noreferrer" className="text-teal-600 flex items-center gap-1 text-[10px] font-bold uppercase tracking-widest hover:underline">
                                     Get Directions <ExternalLink className="w-3 h-3" />
                                 </a>
                             </div>
@@ -132,7 +132,7 @@ export default function Contact() {
                                     width="100%" height="250" style={{ border: 0 }} allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
                                 ></iframe>
                                 <a 
-                                    href="https://www.google.com/maps/dir/?api=1&destination=33.7225244,73.0788647&destination_place_id=ChIJcwOIBN6/3zgR1tF9e6AT-8A" 
+                                    href="https://www.google.com/maps/dir/?api=1&destination=Irshad+Arcade+Aabpara+Market+Islamabad&destination_place_id=ChIJcwOIBN6/3zgR1tF9e6AT-8A" 
                                     target="_blank" 
                                     rel="noreferrer"
                                     className="absolute inset-0 bg-slate-900/0 hover:bg-slate-900/20 transition-all flex items-center justify-center opacity-0 hover:opacity-100 group"
