@@ -146,19 +146,24 @@ export default function Footer() {
                             <span className="absolute -bottom-2 left-0 w-8 h-1 bg-teal-600 rounded-full"></span>
                         </h4>
                         <div className="space-y-8">
-                            <div className="flex items-start gap-4 group">
-                                <div className="w-12 h-12 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center flex-shrink-0 group-hover:border-teal-500 transition-colors">
-                                    <MapPin className="w-5 h-5 text-teal-600" />
-                                </div>
-                                <div>
-                                    <address className="not-italic text-sm font-bold text-slate-300 leading-relaxed mb-1">
-                                        Islamabad HQ
-                                    </address>
-                                    <p className="text-xs text-slate-500 font-medium">
-                                        M-09, Meezanine Floor, Irshad Arcade, Aabpara Market, Islamabad.
-                                    </p>
-                                </div>
-                            </div>
+                                <a 
+                                    href="https://www.google.com/maps/dir/?api=1&destination=33.7225244,73.0788647&destination_place_id=ChIJcwOIBN6/3zgR1tF9e6AT-8A"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    className="flex items-start gap-4 group hover:bg-white/5 p-2 -m-2 rounded-2xl transition-all"
+                                >
+                                    <div className="w-12 h-12 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center flex-shrink-0 group-hover:border-teal-500 transition-colors">
+                                        <MapPin className="w-5 h-5 text-teal-600" />
+                                    </div>
+                                    <div>
+                                        <address className="not-italic text-sm font-bold text-slate-300 leading-relaxed mb-1">
+                                            Islamabad HQ
+                                        </address>
+                                        <p className="text-xs text-slate-500 font-medium">
+                                            M-09, Meezanine Floor, Irshad Arcade, Aabpara Market, Islamabad.
+                                        </p>
+                                    </div>
+                                </a>
 
                             <div className="flex items-start gap-4 group">
                                 <div className="w-12 h-12 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center flex-shrink-0 group-hover:border-teal-500 transition-colors">

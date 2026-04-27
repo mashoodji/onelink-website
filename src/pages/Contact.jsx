@@ -121,15 +121,27 @@ export default function Contact() {
                         <div className="bg-white rounded-[2.5rem] border border-slate-100 overflow-hidden shadow-sm">
                             <div className="p-4 bg-slate-50 border-b border-slate-100 flex justify-between items-center px-6">
                                 <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Aabpara Branch</span>
-                                <a href="https://maps.app.goo.gl/9Zp73h1u5e8D7uV8A" target="_blank" rel="noreferrer" className="text-teal-600 flex items-center gap-1 text-[10px] font-bold uppercase tracking-widest hover:underline">
-                                    Open Maps <ExternalLink className="w-3 h-3" />
+                                <a href="https://www.google.com/maps/dir/?api=1&destination=33.7225244,73.0788647&destination_place_id=ChIJcwOIBN6/3zgR1tF9e6AT-8A" target="_blank" rel="noreferrer" className="text-teal-600 flex items-center gap-1 text-[10px] font-bold uppercase tracking-widest hover:underline">
+                                    Get Directions <ExternalLink className="w-3 h-3" />
                                 </a>
                             </div>
-                            <iframe
-                                title="One Link Location"
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3319.67389803273!2d73.0789!3d33.7225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbfd118a80373%3A0xc0fb13a07b7dd1d6!2sIrshad+Arcade!5e0!3m2!1sen!2spk!4v1"
-                                width="100%" height="250" style={{ border: 0 }} allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
-                            ></iframe>
+                            <div className="relative group">
+                                <iframe
+                                    title="One Link Location"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3319.67389803273!2d73.0789!3d33.7225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbfd118a80373%3A0xc0fb13a07b7dd1d6!2sIrshad+Arcade!5e0!3m2!1sen!2spk!4v1"
+                                    width="100%" height="250" style={{ border: 0 }} allowFullScreen="" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
+                                ></iframe>
+                                <a 
+                                    href="https://www.google.com/maps/dir/?api=1&destination=33.7225244,73.0788647&destination_place_id=ChIJcwOIBN6/3zgR1tF9e6AT-8A" 
+                                    target="_blank" 
+                                    rel="noreferrer"
+                                    className="absolute inset-0 bg-slate-900/0 hover:bg-slate-900/20 transition-all flex items-center justify-center opacity-0 hover:opacity-100 group"
+                                >
+                                    <span className="bg-white text-slate-900 px-4 py-2 rounded-full text-[10px] font-bold uppercase tracking-widest shadow-xl flex items-center gap-2">
+                                        View Directions <MapPin className="w-3 h-3 text-teal-600" />
+                                    </span>
+                                </a>
+                            </div>
                         </div>
 
                         <a href="https://wa.me/923465337620" target="_blank" rel="noreferrer" className="flex items-center justify-center gap-3 bg-green-500 hover:bg-green-600 text-white font-bold py-6 rounded-[2.5rem] shadow-xl shadow-green-500/20 transition-all hover:-translate-y-1">
